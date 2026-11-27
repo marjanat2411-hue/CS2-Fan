@@ -1,0 +1,133 @@
+body{
+  font-family: sans-serif;
+  margin: 0;
+  
+}
+
+/*Зроби цей сайт красивим 😉*/
+.container {
+  max-width: 1000px; /* Максимальна ширина - 1000px */
+  margin: 0 auto;     /* Магія! Центрує блок по горизонталі */
+  padding: 40px 20px; /* Не забуваємо про внутрішні відступи */
+}
+
+header {
+    background-color: #d6ab1c;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 4px solid #3c8527;
+}
+
+.nav-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    font-weight: bold;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: #000000;
+    font-size: 15px;
+    transition: 0.3s;
+    padding:25px;
+    border-radius:10px;
+    background: linear-gradient(to right, red, orange);
+    
+}
+
+.nav-link:hover {
+    color: #3c8527;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #3c8527;
+    text-shadow: 2px 2px 0px #000;
+}
+
+main {
+    padding: 40px 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+    background-color: #d6ab1c;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 30px;
+    color: #edecdf;
+    text-transform: uppercase;
+}
+
+.cards-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card {
+    background-color: #1316cf;
+    width: 280px;
+    padding: 20px;
+    border-radius: 10px;
+    border: 2px solid #444;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: #3c8527;
+}
+
+.hero {
+    height: 500px;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.1)),
+        url('6c49892b4fb6667763449648610b0734.jpg');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.card-img {
+    height: 180px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.card-title {
+    color: #ffd700;
+    margin-top: 0;
+}
+
+.card-desc {
+    font-size: 14px;
+    line-height: 1.5;
+    color: #ccc;
+}
+
+footer {
+    background-color: #d6ab1c;
+    padding: 20px;
+    text-align: center;
+    border-top: 4px solid #3c8527;
+    margin-top: 40px;
+}
+
+.footer-text {
+    color: #00000;
+    font-size: 20px;
+}
